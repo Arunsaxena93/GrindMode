@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🔥 GrindMode</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🔥 GrindMode</h1>
+
+    <h2 id="time">25:00</h2>
+
+    <button onclick="startTimer()">Start Study</button>
+    <button onclick="resetTimer()">Reset</button>
+
+    <p id="message">Stay focused 😤</p>
+
+    <h3 id="studyTime">Today's Study: 0 min</h3>
+    <h3 id="streak">Streak: 0 🔥</h3>
+
+    <h3 id="goal">Daily Goal: Not set</h3>
+    <input type="number" id="goalInput" placeholder="Enter goal (minutes)">
+    <button onclick="setGoal()">Set Goal</button>
+  </div>
+
+  <!-- 🔊 Soft Sound -->
+  <audio id="completeSound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
